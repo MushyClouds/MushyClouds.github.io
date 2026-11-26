@@ -1,7 +1,208 @@
 /*
   ITD110 Zen Garden Project
-  Your name:
-  Your design concept (one sentence):
+  Your name: Ace Efrem
+  Your design concept (one sentence): Im looking to create a Bauhaus-style page since i think it would work well with the buttons at the bottom of the page
 
   All of your CSS goes in this file.
 */
+
+
+
+
+
+/*------------------------------------------------- GREATER Disclaimer */ 
+
+#disclaimer{
+    background-color: Tomato;
+}
+
+#skip-link{
+    background-color: LightCyan;
+}
+
+
+/*------------------------------------------------- GREATER Header */ 
+
+#site-header{
+    background-color: Gold;
+}
+
+
+/*-------------------------------- Lesser thin utility nav */
+#utility-nav{
+    background-color: LightSalmon;
+}
+
+
+/*-------------------------------- Lesser branding */
+#branding{
+    background-color: MediumSeaGreen;
+}
+
+#logo{
+    background-color: HotPink;
+}
+
+
+/*-------------------------------- Lesser big main nav */
+#main-nav{
+    background-color: CornflowerBlue;
+}
+
+.menu{
+    background-color: Lavender;
+}
+
+
+/*------------------------------------------------- GREATER Main */ 
+#main{
+    background-color: MistyRose;
+}
+
+.menu-item{
+    background-color: Khaki;
+}
+
+.submenu{
+    background-color: SteelBlue;
+}
+
+/*-------------------------------- Lesser hero section */
+#hero{
+    background-color: DarkOrange;
+}
+
+.hero-image{
+    background-color: Moccasin;
+}
+
+.hero-text{
+    background-color: MediumOrchid;
+}
+
+/*-------------------------------- Lesser news section */
+#news{
+    background-color: NavajoWhite;
+}
+
+
+/*-------------------------------- Lesser events section */
+/*-------------------------------- Lesser quick links section */
+
+
+
+/*------------------------------------------------- GREATER Footer */ 
+
+
+
+
+
+
+
+
+
+/*----------------------------------------- overall nav bar */ 
+/*----------------------------------------- top utility nav layer */ 
+
+
+
+
+/*----------------------------------------- main navigation layer */
+
+
+
+
+
+
+/*----------------------------------------- the big ol HEROOOO :D */
+
+
+
+.button{
+    background-color: MidnightBlue;
+}
+
+
+/*----------------------------------------- the cards/blocks area */
+
+
+.card-list{
+    background-color: Olive;
+}
+
+.card{
+    background-color: Orange;
+}
+
+.date{
+    background-color: Orchid;
+}
+
+.more-link{
+    background-color: PaleGoldenrod;
+}
+
+
+/*----------------------------------------- events & upcoming block */
+
+#events{
+    background-color: PaleGreen;
+}
+
+.event-list{
+    background-color: Turquoise;
+}
+
+.event{
+    background-color: PaleVioletRed;
+}
+
+.event-date{
+    background-color: Peru;
+}
+
+
+/*----------------------------------------- the colourful buttons */
+
+#quick-links{
+    background-color: Plum;
+}
+
+.quick-link-list{
+    background-color: PowderBlue;
+}
+
+
+/*----------------------------------------- contact bar above footer */
+
+#school-contact{
+    background-color: RosyBrown;
+}
+
+#district-contact{
+    background-color: RoyalBlue;
+}
+
+
+/*----------------------------------------- lame bottom footer stuff */
+
+#site-footer{
+    background-color: Salmon;
+}
+
+#footer-nav{
+    background-color: SandyBrown;
+}
+
+#social{
+    background-color: SeaGreen;
+}
+
+#legal{
+    background-color: Red;
+}
+
+#copyright{
+    background-color: Sienna;
+}
+
