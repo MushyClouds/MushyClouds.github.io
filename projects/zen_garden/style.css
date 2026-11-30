@@ -8,12 +8,17 @@
 
 
 
+body{
+  background-color: White;
+}  
+
 
 
 /*------------------------------------------------- GREATER Disclaimer */ 
 
 #disclaimer{
     background-color: Tomato;
+    margin: 0px;
 }
 
 #skip-link{
@@ -24,15 +29,36 @@
 /*------------------------------------------------- GREATER Header */ 
 
 #site-header{
-    background-color: Gold;
+    background-color: White;
+    border: 5px solid Black;
 }
 
 
 /*-------------------------------- Lesser thin utility nav */
 #utility-nav{
-    background-color: LightSalmon;
+    background-color: Gold;
+    border-bottom: 5px solid Black;
+    margin: none; 
+  }
+
+#utility-nav ul{
+    list-style: none;
+    display: flex;
+    justify-self: center; 
 }
 
+#utility-nav li{
+    margin: 0.7rem;
+    border: 5px outset DodgerBlue;
+    background: DodgerBlue;
+    padding: 0.5rem;
+    
+}
+
+#utility-nav a{
+    color: White;
+    text-decoration: none;
+} 
 
 /*-------------------------------- Lesser branding */
 #branding{
@@ -56,7 +82,7 @@
 
 /*------------------------------------------------- GREATER Main */ 
 #main{
-    background-color: MistyRose;
+    background-color: Maroon;
 }
 
 .menu-item{
