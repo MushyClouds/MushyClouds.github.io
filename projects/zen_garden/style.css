@@ -73,12 +73,49 @@ body{
 /*-------------------------------- Lesser big main nav */
 #main-nav{
     background-color: CornflowerBlue;
-}
+  }
 
+/*dropdown*/
 .menu{
     background-color: Lavender;
+    display: flex;
+    list-style: none;
+    border: 7px outset lemonchiffon;
 }
 
+/*drowpdon button*/
+.menu-item{
+    background-color: pink;
+    color: cyan;
+    margin: 0.7rem;
+}
+
+/* dropdown content*/
+.submenu{
+    display: none;
+    background-color: blue;
+}
+
+.submenu a{
+    color: black;
+    text-decoration: none;
+    display: block;
+}
+
+
+/* the movement behind the dropdown button*/
+
+.submenu a:hover{
+    background-color: brown;
+}
+
+.menu-item:hover .submenu{
+    display: block;
+}
+
+.menu-item:hover .menu-item{
+    background-color: red
+}
 
 /*------------------------------------------------- GREATER Main */ 
 #main{
