@@ -44,7 +44,7 @@ body{
 #utility-nav ul{
     list-style: none;
     display: flex;
-    justify-self: center; 
+    justify-self: right; 
 }
 
 #utility-nav li{
@@ -63,37 +63,49 @@ body{
 /*-------------------------------- Lesser branding */
 #branding{
     background-color: MediumSeaGreen;
+    background-color: HotPink;
+    width: 30px;
+    height: auto; /* auto adjust to stop warp*/
 }
 
 #logo{
     background-color: HotPink;
+    width: 30px;
+    height: auto; /* auto adjust to stop warp*/
+
 }
 
 
 /*-------------------------------- Lesser big main nav */
 #main-nav{
     background-color: CornflowerBlue;
-  }
+    border: 5px solid black;
+}
 
 /*dropdown*/
 .menu{
     background-color: Lavender;
     display: flex;
     list-style: none;
-    border: 7px outset lemonchiffon;
+    justify-self: center;
 }
 
-/*drowpdon button*/
+/*drowpdon container*/
 .menu-item{
     background-color: pink;
     color: cyan;
     margin: 0.7rem;
+    position: relative;
+    border: 7px outset lemonchiffon;
+    justify-self: center;
 }
 
-/* dropdown content*/
+
+/* */
 .submenu{
     display: none;
     background-color: blue;
+    position: absolute; /*stop evrytin from movin wen it move*/
 }
 
 .submenu a{
@@ -113,9 +125,7 @@ body{
     display: block;
 }
 
-.menu-item:hover .menu-item{
-    background-color: red
-}
+
 
 /*------------------------------------------------- GREATER Main */ 
 #main{
