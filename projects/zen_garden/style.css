@@ -64,15 +64,14 @@ body{
 #branding{
     background-color: MediumSeaGreen;
     background-color: HotPink;
-    width: 30px;
-    height: auto; /* auto adjust to stop warp*/
+    
 }
 
 #logo{
     background-color: HotPink;
-    width: 30px;
+    width: 20px;
     height: auto; /* auto adjust to stop warp*/
-
+    overflow: hidden;
 }
 
 
@@ -153,51 +152,14 @@ body{
     background-color: MediumOrchid;
 }
 
-/*-------------------------------- Lesser news section */
-#news{
-    background-color: NavajoWhite;
-}
-
-
-/*-------------------------------- Lesser events section */
-/*-------------------------------- Lesser quick links section */
-
-
-
-/*------------------------------------------------- GREATER Footer */ 
-
-
-
-
-
-
-
-
-
-/*----------------------------------------- overall nav bar */ 
-/*----------------------------------------- top utility nav layer */ 
-
-
-
-
-/*----------------------------------------- main navigation layer */
-
-
-
-
-
-
-/*----------------------------------------- the big ol HEROOOO :D */
-
-
-
 .button{
     background-color: MidnightBlue;
 }
 
-
-/*----------------------------------------- the cards/blocks area */
-
+/*-------------------------------- Lesser news section */
+#news{
+    background-color: NavajoWhite;
+}
 
 .card-list{
     background-color: Olive;
@@ -215,9 +177,7 @@ body{
     background-color: PaleGoldenrod;
 }
 
-
-/*----------------------------------------- events & upcoming block */
-
+/*-------------------------------- Lesser events section */
 #events{
     background-color: PaleGreen;
 }
@@ -234,9 +194,7 @@ body{
     background-color: Peru;
 }
 
-
-/*----------------------------------------- the colourful buttons */
-
+/*-------------------------------- Lesser quick links section */
 #quick-links{
     background-color: Plum;
 }
@@ -244,21 +202,7 @@ body{
 .quick-link-list{
     background-color: PowderBlue;
 }
-
-
-/*----------------------------------------- contact bar above footer */
-
-#school-contact{
-    background-color: RosyBrown;
-}
-
-#district-contact{
-    background-color: RoyalBlue;
-}
-
-
-/*----------------------------------------- lame bottom footer stuff */
-
+/*------------------------------------------------- GREATER Footer */ 
 #site-footer{
     background-color: Salmon;
 }
@@ -278,4 +222,14 @@ body{
 #copyright{
     background-color: Sienna;
 }
+
+/*----------------------------------------- school contact section */
+#school-contact{
+    background-color: RosyBrown;
+}
+
+#district-contact{
+    background-color: RoyalBlue;
+}
+
 
