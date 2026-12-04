@@ -19,6 +19,7 @@ body{
 #disclaimer{
     background-color: Tomato;
     margin: 0px;
+    border: 5px solid black;
 }
 
 #skip-link{
@@ -67,9 +68,10 @@ body{
     
 }
 
-#logo{
+#logo img{
     background-color: HotPink;
-    width: 20px;
+    max-width: 90%%;
+    width: 40vh;
     height: auto; /* auto adjust to stop warp*/
     overflow: hidden;
 }
@@ -78,7 +80,7 @@ body{
 /*-------------------------------- Lesser big main nav */
 #main-nav{
     background-color: CornflowerBlue;
-    border: 5px solid black;
+    border-top: 5px solid black;
 }
 
 /*dropdown*/
@@ -146,6 +148,10 @@ body{
 
 .hero-image{
     background-color: Moccasin;
+    max-width: 90%%;
+    width: 60vh;
+    height: auto; /* auto adjust to stop warp*/
+    overflow: hidden;
 }
 
 .hero-text{
