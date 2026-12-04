@@ -20,10 +20,13 @@ body{
     background-color: Tomato;
     margin: 0px;
     border: 5px solid black;
+    padding: 0px;
 }
 
 #skip-link{
     background-color: LightCyan;
+    justify-content: center;
+    border: 2px outset LightCyan;
 }
 
 
@@ -64,12 +67,14 @@ body{
 /*-------------------------------- Lesser branding */
 #branding{
     background-color: MediumSeaGreen;
-    background-color: HotPink;
-    
+    text-align: center;  
+}
+
+#logo{
+  justify-content: center;
 }
 
 #logo img{
-    background-color: HotPink;
     max-width: 90%%;
     width: 40vh;
     height: auto; /* auto adjust to stop warp*/
@@ -175,6 +180,12 @@ body{
     background-color: Orange;
 }
 
+.card img{
+    max-width: 90%%;
+    width: 20vh;
+    height: auto; /* auto adjust to stop warp*/
+    overflow: hidden;
+}
 .date{
     background-color: Orchid;
 }
