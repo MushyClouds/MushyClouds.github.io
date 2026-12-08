@@ -17,16 +17,15 @@ body{
 /*------------------------------------------------- GREATER Disclaimer */ 
 
 #disclaimer{
-    background-color: Tomato;
+    background-color: Black;
     margin: 0px;
     border: 5px solid black;
     padding: 0px;
+    color: White;
 }
 
 #skip-link{
-    background-color: LightCyan;
-    justify-content: center;
-    border: 2px outset LightCyan;
+    display: none;
 }
 
 
@@ -35,6 +34,13 @@ body{
 #site-header{
     background-color: White;
     border: 5px solid Black;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    grid-template-areas:
+    "utility utility"
+    "branding main";
+    align-items: center;
+
 }
 
 
@@ -136,6 +142,8 @@ body{
 /*------------------------------------------------- GREATER Main */ 
 #main{
     background-color: Maroon;
+    margin-top: 2vh;
+
 }
 
 .menu-item{
