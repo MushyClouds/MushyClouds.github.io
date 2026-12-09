@@ -319,6 +319,7 @@ h1, h2, h3{
     background-color: Black;
     color: White;
     padding: 0.4rem 0.8rem;
+    text-align: center;
 }
 
 .quick-link-list{
@@ -351,32 +352,67 @@ h1, h2, h3{
 
 /*------------------------------------------------- GREATER Footer */ 
 #site-footer{
-    background-color: Salmon;
+    background-color: Black;
+    color: Linen;
+    padding: 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+#site-footer a{
+    color: Gold;
 }
 
 #footer-nav{
-    background-color: SandyBrown;
+    background-color: White;
+    padding: 1rem;
+}
+
+#footer-nav ul{
+    list-style: none;
+}
+
+#footer-nav a{
+    color: Black;
+    font-weight: bold;
+    text-decoration: none;
 }
 
 #social{
-    background-color: SeaGreen;
+    background-color: RoyalBlue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+}
+
+#social img{
+  width: 45px;
 }
 
 #legal{
-    background-color: Red;
+    border: 2px solid Linen;
+    padding: 1rem;
+    grid-column: 1 / 3;
 }
 
 #copyright{
-    background-color: Sienna;
+    color: Gold;
+    font-weight: bold;
 }
 
 /*----------------------------------------- school contact section */
 #school-contact{
-    background-color: RosyBrown;
+    background-color: Crimson;
+    color: White;
+    padding: 1rem;
 }
 
 #district-contact{
-    background-color: RoyalBlue;
+    background-color: Gold;
+    text-align: right;
+    color: RoyalBlue;
 }
 
 
