@@ -18,6 +18,35 @@ h1, h2, h3{
   text-transform: uppercase;
 }
 
+/*------------------------------------------------- GREATER Mobile */
+
+@media (max-width: 600px) {
+  #site-header,
+  #hero,
+  .card-list,
+  .event-list,
+  .quick-link-list,
+  #site-footer {
+    grid-template-columns: 1fr;
+    grid-template-areas: none; /* forget the orginal layout */
+  }
+
+  #utility-nav,
+  #branding,
+  #main-nav {
+    grid-area: auto;
+    border-left: none;
+  }
+
+  #utility-nav ul,
+  .menu {
+    flex-direction: column; /*force everything to stack on eachother */
+  }
+
+  #logo img {
+    max-width: 220px;
+  }
+}
 
 /*------------------------------------------------- GREATER Disclaimer */ 
 
