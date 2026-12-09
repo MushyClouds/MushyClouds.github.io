@@ -9,19 +9,22 @@
 
 
 body{
-  background-color: White;
+  background-color: Linen;
+  font-family: Arial, sans-serif;
+  margin: 0;
 }  
 
+h1, h2, h3{
+  text-transform: uppercase;
+}
 
 
 /*------------------------------------------------- GREATER Disclaimer */ 
 
 #disclaimer{
     background-color: Black;
-    margin: 0px;
-    border: 5px solid black;
-    padding: 0px;
-    color: White;
+    padding: 1rem;
+    color: Linen;
 }
 
 #skip-link{
@@ -32,91 +35,88 @@ body{
 /*------------------------------------------------- GREATER Header */ 
 
 #site-header{
-    background-color: White;
     border: 5px solid Black;
     display: grid;
-    grid-template-columns: auto 1fr;
+    grid-template-columns: 1fr 260px;
     grid-template-areas:
     "utility utility"
-    "branding main";
-    align-items: center;
-
+    "main branding";
 }
 
 
 /*-------------------------------- Lesser thin utility nav */
 #utility-nav{
+    grid-area: utility;
     background-color: Gold;
     border-bottom: 5px solid Black;
-    margin: none; 
+    padding: 0.5rem;
   }
 
 #utility-nav ul{
     list-style: none;
     display: flex;
-    justify-self: right; 
+    justify-content: flex-end;
+    gap: 0.75rem; /* adds space between buttons */
 }
 
 #utility-nav li{
-    margin: 0.7rem;
-    border: 5px outset DodgerBlue;
-    background: DodgerBlue;
-    padding: 0.5rem;
+    border: 3px solid Black;
+    background: RoyalBlue;
+    padding: 0.3rem 0.6rem; /* topbottom leftright */
     
 }
 
 #utility-nav a{
     color: White;
     text-decoration: none;
+    font-weight: bold;
 } 
 
 /*-------------------------------- Lesser branding */
 #branding{
-    background-color: MediumSeaGreen;
-    text-align: center;  
-}
-
-#logo{
-  justify-content: center;
+    grid-area: branding;
+    background-color: White;
+    border-left: 5px solid Black;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
 }
 
 #logo img{
-    max-width: 90%%;
-    width: 40vh;
-    height: auto; /* auto adjust to stop warp*/
-    overflow: hidden;
+    width: 100%
 }
 
 
 /*-------------------------------- Lesser big main nav */
 #main-nav{
-    background-color: CornflowerBlue;
-    border-top: 5px solid black;
+    grid-area: main;
+    display: flex;
+    align-items: center;
+    padding: 1rem
 }
 
 /*dropdown*/
 .menu{
-    background-color: Lavender;
     display: flex;
+    flex-wrap: wrap; /* keeps things inside all organised */
     list-style: none;
-    justify-self: center;
+    gap: 0.75rem; /* spaec between */
 }
 
 /*drowpdon container*/
 .menu-item{
-    background-color: pink;
-    color: cyan;
-    margin: 0.7rem;
-    position: relative;
-    border: 7px outset lemonchiffon;
-    justify-self: center;
+    background-color: Crimson;
+    border: 4px solid Black;
+    padding: 0.5rem 0.8rem; /* topbottom leftright*/
+    color: White;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
 }
-
 
 /* */
 .submenu{
     display: none;
-    background-color: blue;
     position: absolute; /*stop evrytin from movin wen it move*/
 }
 
