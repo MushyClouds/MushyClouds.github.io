@@ -270,19 +270,41 @@ h1, h2, h3{
 
 /*-------------------------------- Lesser events section */
 #events{
-    background-color: PaleGreen;
+    background-color: White;
+    margin: 1.5rem;
+    padding: 2rem;
+    border: 5px solid Black;
+}
+
+#events h2{
+  background-color: RoyalBlue;
+  color: White;
+  border: 4px solid Black;
+  padding: 0.4rem 0.8rem;
+  text-align: center;
+
 }
 
 .event-list{
-    background-color: Turquoise;
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
 }
 
 .event{
-    background-color: PaleVioletRed;
+    background-color: Linen;
+    border: 4px solid Black;
+    padding: 1rem;
 }
 
 .event-date{
-    background-color: Peru;
+    background-color: Crimson;
+    color: White;
+    border: 2px solid Black;
+    padding: 0.2rem 0.5rem;
+    font-weight: bold;
 }
 
 /*-------------------------------- Lesser quick links section */
