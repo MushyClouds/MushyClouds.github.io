@@ -196,31 +196,76 @@ h1, h2, h3{
     align-self: flex-end; /* TO THE RIGHTTTTT */
 }
 
+.button:hover{
+    scale: 1.2;
+}
+
 /*-------------------------------- Lesser news section */
 #news{
-    background-color: NavajoWhite;
+    margin: 1.5rem;
+    padding: 2rem;
+    border: 5px solid Black;
+}
+
+/*lil news title box tee hee */
+
+#news h2{
+    background-color: Crimson;
+    color: White;
+    border: 5px solid Black;
+    padding: 0.5rem;
+    text-align: center;
 }
 
 .card-list{
-    background-color: Olive;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1.5rem; /* quarentine rules */
 }
 
 .card{
-    background-color: Orange;
+    background-color: White;
+    border: 4px solid Black;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
 }
 
 .card img{
-    max-width: 90%%;
-    width: 20vh;
-    height: auto; /* auto adjust to stop warp*/
-    overflow: hidden;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /*STAY IN THE BOX */
+    border: 3px solid Black;
 }
 .date{
-    background-color: Orchid;
+    background-color: Gold;
+    border: 2px solid Black;
+    display: inline-block; /* the thing that makes em tall card shaps */
+    padding: 0.2rem 0.5rem;
+    font-weight: bold;
+    align-self: flex-end; /* move to right*/
 }
 
 .more-link{
-    background-color: PaleGoldenrod;
+    text-align: right;
+}
+
+/* the actual like, word part, the clicky thingy*/
+.more-link a{
+    background-color: Black;
+    color: Linen;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.card:hover{
+    scale: 1.05;
+}
+
+.more-link:hover{
+    scale: 1.05;
 }
 
 /*-------------------------------- Lesser events section */
