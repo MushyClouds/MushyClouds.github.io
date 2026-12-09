@@ -114,6 +114,13 @@ h1, h2, h3{
     text-transform: uppercase;
 }
 
+.menu-item a {
+    color: White;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
 /* */
 .submenu{
     display: none;
